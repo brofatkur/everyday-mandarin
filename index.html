@@ -170,9 +170,19 @@
     .card { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 32px; }
     .card h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 22px; display: flex; align-items: center; gap: 10px; }
     .card h3 .cn { color: var(--red); }
-    .visa-banner { display: block; max-width: 320px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); transition: transform .2s, box-shadow .2s; }
-    .visa-banner:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
-    .visa-banner img { width: 100%; }
+    .visa-card { position: relative; overflow: hidden; background: linear-gradient(160deg, #fff 0%, #fff 55%, #fdf1ef 100%); display: flex; flex-direction: column; }
+    .visa-glyph { position: absolute; right: -10px; bottom: -30px; font-size: 130px; line-height: 1; color: rgba(200,32,27,.06); pointer-events: none; }
+    .visa-card h3 { margin-bottom: 8px; }
+    .visa-lead { color: var(--muted); font-size: .95rem; margin-bottom: 20px; }
+    .visa-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .visa-tile { display: flex; gap: 12px; align-items: center; padding: 14px; border-radius: 14px; background: #fff; border: 1px solid var(--line); }
+    .visa-tile img { width: 44px; height: 32px; object-fit: cover; border-radius: 6px; box-shadow: 0 4px 10px -6px rgba(0,0,0,.5); }
+    .visa-tile b { display: block; font-size: .98rem; }
+    .visa-tile span { font-size: .78rem; color: var(--muted); font-weight: 500; }
+    .visa-list { margin: 20px 0 24px; display: grid; gap: 10px; }
+    .visa-list li { display: flex; gap: 10px; font-size: .92rem; font-weight: 500; color: #34394b; }
+    .visa-list li::before { content: "✓"; flex: 0 0 22px; height: 22px; border-radius: 50%; background: var(--red); color: #fff; display: grid; place-items: center; font-size: .7rem; font-weight: 800; margin-top: 1px; }
+    .visa-cta { margin-top: auto; align-self: flex-start; position: relative; }
     .news-section { padding-top: 0; }
 
     /* Jobs */
@@ -182,20 +192,30 @@
     .chip { font: inherit; font-size: .85rem; font-weight: 700; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: #444a5c; cursor: pointer; transition: .2s; }
     .chip:hover { border-color: var(--red); color: var(--red); }
     .chip.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+    .chip { display: inline-flex; align-items: center; gap: 8px; }
+    .chip img { width: 20px; height: 14px; object-fit: cover; border-radius: 3px; }
     .job-search { width: 100%; font: inherit; font-size: .95rem; padding: 13px 18px; border-radius: 14px; border: 1px solid var(--line); background: var(--cream); outline: 0; transition: border-color .2s, background .2s; }
     .job-search:focus { border-color: var(--red); background: #fff; }
     .job-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-    .job-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 12px; transition: transform .2s, box-shadow .2s, border-color .2s; min-height: 210px; }
+    .job-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 12px; transition: transform .2s, box-shadow .2s, border-color .2s; min-height: 260px; }
     .job-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: transparent; }
     .job-top { display: flex; gap: 14px; align-items: flex-start; }
-    .job-logo { flex: 0 0 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; color: #fff; font-size: 1.05rem; }
+    .job-logo { flex: 0 0 46px; height: 46px; border-radius: 12px; overflow: hidden; box-shadow: 0 6px 14px -8px rgba(0,0,0,.5); }
+    .job-logo img { width: 100%; height: 100%; object-fit: cover; }
+    .job-actions { display: flex; gap: 8px; }
+    .job-actions a { flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 10px 12px; border-radius: 10px; font-weight: 700; font-size: .85rem; transition: background .2s, color .2s, border-color .2s; }
+    .job-actions .apply { border: 1px solid var(--line); color: var(--ink); }
+    .job-actions .apply:hover { border-color: var(--red); color: var(--red); }
+    .job-actions .wa { background: #25d366; color: #fff; }
+    .job-actions .wa:hover { background: #1ebe5b; }
+    .job-actions svg { width: 16px; height: 16px; }
     .job-card h3 { font-size: 1.02rem; font-weight: 800; line-height: 1.35; }
     .job-card .company { font-size: .88rem; color: var(--muted); font-weight: 600; margin-top: 2px; }
     .job-tags { display: flex; flex-wrap: wrap; gap: 6px; }
     .job-tags span { font-size: .76rem; font-weight: 600; padding: 5px 10px; border-radius: 8px; background: #f4f2ee; color: #4a4f60; }
     .job-tags .salary { background: #eaf6ee; color: #1f7a3d; }
-    .job-bottom { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 12px; border-top: 1px dashed var(--line); font-size: .8rem; color: var(--muted); }
-    .job-bottom a { font-weight: 700; color: var(--red); white-space: nowrap; }
+    .job-bottom { margin-top: auto; padding-top: 12px; border-top: 1px dashed var(--line); font-size: .8rem; color: var(--muted); }
+
     .job-card.skeleton { background: linear-gradient(90deg, #f4f2ee 25%, #faf8f5 50%, #f4f2ee 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; border: 0; }
     @keyframes shimmer { to { background-position: -200% 0; } }
     .job-empty { grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--radius); }
@@ -276,6 +296,7 @@
     }
     @media (max-width: 920px) {
       .tips .container, .about-top, .info-grid, .contact-wrap, .benefits { grid-template-columns: 1fr; }
+      .visa-tiles { grid-template-columns: 1fr; }
       .tips .container { gap: 36px; }
       .tips-intro { position: static; }
       .footer-top { grid-template-columns: 1fr 1fr; }
@@ -499,18 +520,17 @@
       <div class="container">
         <div class="jobs-head reveal">
           <div class="section-head" style="margin-bottom:0">
-            <span class="eyebrow">招聘 · Lowongan Terbaru</span>
-            <h2>Lowongan Kerja Mandarin</h2>
-            <p>Info lowongan kerja terbaru bagi Anda yang bisa Mandarin, dirangkum dari Google.</p>
+            <span class="eyebrow">招聘 · Kerja di Luar Negeri</span>
+            <h2>Lowongan Kerja Mandarin di Taiwan &amp; China</h2>
+            <p>Lowongan terbaru di Taiwan dan China bagi Anda yang bisa Mandarin &amp; Bahasa Indonesia. Butuh bantuan visa, izin kerja, atau persiapan berangkat? Tanya Everyday Mandarin.</p>
           </div>
           <div class="jobs-tools">
             <div class="chips" role="tablist">
               <button class="chip active" data-cat="all">Semua</button>
-              <button class="chip" data-cat="penerjemah">Penerjemah</button>
-              <button class="chip" data-cat="guru">Guru / Tutor</button>
-              <button class="chip" data-cat="bisnis">Bisnis &amp; Admin</button>
+              <button class="chip" data-cat="Taiwan"><img src="assets/twflag.gif" alt="" /> Taiwan</button>
+              <button class="chip" data-cat="China"><img src="assets/cnflag.gif" alt="" /> China</button>
             </div>
-            <input type="search" id="jobSearch" class="job-search" placeholder="Cari posisi, perusahaan, atau kota..." aria-label="Cari lowongan" />
+            <input type="search" id="jobSearch" class="job-search" placeholder="Cari posisi, perusahaan, atau kota (Taipei, Shenzhen...)" aria-label="Cari lowongan" />
           </div>
         </div>
         <div class="job-grid" id="jobGrid" aria-live="polite">
@@ -520,7 +540,7 @@
           <span id="jobMeta"></span>
           <div class="jobs-foot-actions">
             <button class="btn btn-outline" id="jobMore" hidden>Tampilkan lebih banyak</button>
-            <a class="btn btn-primary" href="https://www.google.com/search?q=lowongan+kerja+bahasa+mandarin&amp;ibp=htl;jobs" target="_blank" rel="noopener">Lihat semua di Google</a>
+            <a class="btn btn-primary" href="https://www.google.com/search?q=Indonesian+translator+jobs+Taiwan+China&amp;ibp=htl;jobs" target="_blank" rel="noopener">Lihat semua di Google</a>
           </div>
         </div>
       </div>
@@ -541,9 +561,26 @@
             </ul>
             <a href="https://www.everydaymandarin.com/news/archive" target="_blank" rel="noopener" class="link-more">More News →</a>
           </div>
-          <div class="card reveal">
-            <h3><span class="cn">签证</span> Visa China &amp; Taiwan</h3>
-            <a class="visa-banner" href="https://wa.me/6281399933100" target="_blank" rel="noopener"><img src="assets/bisa.JPG" alt="Visa China Rp 570.000 - Visa Taiwan Rp 510.000" loading="lazy" /></a>
+          <div class="card visa-card reveal">
+            <span class="visa-glyph cn" aria-hidden="true">签证</span>
+            <h3><span class="cn">签证</span> Visa &amp; Legalisir</h3>
+            <p class="visa-lead">Urus visa dan dokumen ke China &amp; Taiwan tanpa repot, dibantu tim Everyday Mandarin.</p>
+            <div class="visa-tiles">
+              <div class="visa-tile">
+                <img src="assets/cnflag.gif" alt="Bendera China" />
+                <div><b>Visa China</b><span>Studi, bisnis &amp; wisata</span></div>
+              </div>
+              <div class="visa-tile">
+                <img src="assets/twflag.gif" alt="Bendera Taiwan" />
+                <div><b>Visa Taiwan</b><span>Termasuk persiapan interview</span></div>
+              </div>
+            </div>
+            <ul class="visa-list">
+              <li>Legalisir TETO (Taipei Economic and Trade Office)</li>
+              <li>Legalisir Kedutaan China</li>
+              <li>Penerjemah tersumpah Mandarin</li>
+            </ul>
+            <a class="btn btn-primary visa-cta" href="https://wa.me/6281399933100?text=Halo%20Everyday%20Mandarin%2C%20saya%20ingin%20tanya%20biaya%20dan%20syarat%20visa%20China%2FTaiwan." target="_blank" rel="noopener">Cek Biaya &amp; Syarat via WhatsApp</a>
           </div>
         </div>
       </div>
@@ -693,7 +730,10 @@
     const jobMore = document.getElementById('jobMore');
     const jobSearch = document.getElementById('jobSearch');
     const PAGE = 9;
-    const catColor = { penerjemah: 'var(--red)', guru: 'var(--blue)', bisnis: 'var(--gold)' };
+    const flags = { Taiwan: 'assets/twflag.gif', China: 'assets/cnflag.gif' };
+    const waIcon = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.3-1.7a11.8 11.8 0 0 0 5.7 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></svg>';
+    const waLink = (j) => 'https://wa.me/6281399933100?text=' + encodeURIComponent(
+      `Halo Everyday Mandarin, saya tertarik dengan lowongan "${j.title}" di ${j.company} (${[j.location, j.country].filter(Boolean).join(', ')}). Mohon info lebih lanjut.`);
     let allJobs = [], cat = 'all', shown = PAGE;
 
     const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -707,8 +747,8 @@
 
     function renderJobs() {
       const q = jobSearch.value.trim().toLowerCase();
-      const list = allJobs.filter(j => (cat === 'all' || j.category === cat) &&
-        (!q || [j.title, j.company, j.location].join(' ').toLowerCase().includes(q)));
+      const list = allJobs.filter(j => (cat === 'all' || j.country === cat) &&
+        (!q || [j.title, j.company, j.location, j.country].join(' ').toLowerCase().includes(q)));
       if (!list.length) {
         jobGrid.innerHTML = '<div class="job-empty">Belum ada lowongan yang cocok. Coba kata kunci lain atau <a href="https://wa.me/6281399933100" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">tanya kami via WhatsApp</a>.</div>';
         jobMore.hidden = true;
@@ -717,17 +757,18 @@
       jobGrid.innerHTML = list.slice(0, shown).map(j => `
         <article class="job-card">
           <div class="job-top">
-            <span class="job-logo" style="background:${catColor[j.category] || 'var(--ink)'}">${esc((j.company || '?').replace(/^(PT\.?|CV\.?)\s*/i, '').charAt(0).toUpperCase())}</span>
+            <span class="job-logo">${flags[j.country] ? `<img src="${flags[j.country]}" alt="${esc(j.country)}" />` : ''}</span>
             <div><h3>${esc(j.title)}</h3><div class="company">${esc(j.company)}</div></div>
           </div>
           <div class="job-tags">
-            ${j.location ? `<span>📍 ${esc(j.location)}</span>` : ''}
+            <span>📍 ${esc([j.location, j.country].filter(Boolean).join(', '))}</span>
             ${j.type ? `<span>${esc(j.type)}</span>` : ''}
-            <span class="salary">${esc(j.salary || 'Gaji tidak ditampilkan')}</span>
+            <span class="salary">${esc(j.salary || 'Gaji: tanya EM')}</span>
           </div>
-          <div class="job-bottom">
-            <span>${esc([j.source, ago(j)].filter(Boolean).join(' · '))}</span>
-            <a href="${esc(safeUrl(j.link))}" target="_blank" rel="noopener nofollow">Lamar →</a>
+          <div class="job-bottom">${esc([j.source, ago(j)].filter(Boolean).join(' · '))}</div>
+          <div class="job-actions">
+            <a class="apply" href="${esc(safeUrl(j.link))}" target="_blank" rel="noopener nofollow">Lamar →</a>
+            <a class="wa" href="${esc(waLink(j))}" target="_blank" rel="noopener">${waIcon} Tanya via WA</a>
           </div>
         </article>`).join('');
       jobMore.hidden = list.length <= shown;
@@ -744,7 +785,7 @@
       }
       allJobs = data.jobs || [];
       const when = data.updated ? new Date(data.updated).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-      jobMeta.textContent = `${allJobs.length} lowongan${when ? ' · diperbarui ' + when : ''}${data.source === 'google' ? ' · sumber: Google Jobs' : ''}`;
+      jobMeta.textContent = `${allJobs.length} lowongan Taiwan & China${when ? ' · diperbarui ' + when : ''}${data.source === 'google' ? ' · sumber: Google Jobs' : ''}`;
       renderJobs();
     }
 

@@ -1,38 +1,56 @@
 const fallback = require('../data/jobs.json');
 
-const QUERY = process.env.JOBS_QUERY || 'lowongan kerja bahasa mandarin';
-const LOCATION = process.env.JOBS_LOCATION || 'Indonesia';
+const SEARCHES = [
+  { q: 'Indonesian translator', location: 'Taiwan', gl: 'tw', country: 'Taiwan' },
+  { q: '印尼語 翻譯', location: 'Taiwan', gl: 'tw', country: 'Taiwan' },
+  { q: 'Indonesian speaker', location: 'China', gl: 'cn', country: 'China' },
+];
 
-function categorize(title) {
-  const t = title.toLowerCase();
-  if (/(guru|teacher|tutor|pengajar|trainer|instruktur|mentor)/.test(t)) return 'guru';
-  if (/(translator|penerjemah|interpreter|juru bahasa|speaker)/.test(t)) return 'penerjemah';
-  return 'bisnis';
+function detectCountry(location, fallbackCountry) {
+  const l = (location || '').toLowerCase();
+  if (/(taiwan|taipei|taichung|kaohsiung|tainan|hsinchu|taoyuan|台灣|臺灣)/.test(l)) return 'Taiwan';
+  if (/(china|beijing|shanghai|guangzhou|shenzhen|xiamen|hangzhou|中国)/.test(l)) return 'China';
+  return fallbackCountry;
 }
 
-async function fromGoogleJobs(key) {
-  const params = new URLSearchParams({ engine: 'google_jobs', q: QUERY, location: LOCATION, hl: 'id', gl: 'id', api_key: key });
+async function searchGoogleJobs(key, s) {
+  const params = new URLSearchParams({ engine: 'google_jobs', q: s.q, location: s.location, gl: s.gl, hl: 'en', api_key: key });
   const res = await fetch(`https://serpapi.com/search.json?${params}`, { signal: AbortSignal.timeout(15000) });
   if (!res.ok) throw new Error(`SerpAPI ${res.status}`);
   const data = await res.json();
-  const results = data.jobs_results || [];
-  if (!results.length) throw new Error('Google Jobs: no results');
 
-  return results.map((j) => {
+  return (data.jobs_results || []).map((j) => {
     const ext = j.detected_extensions || {};
     const apply = (j.apply_options || [])[0];
     return {
       title: j.title,
       company: j.company_name,
       location: j.location,
+      country: detectCountry(j.location, s.country),
       salary: ext.salary || '',
       type: ext.schedule_type || '',
       postedAgo: ext.posted_at || '',
       source: apply ? apply.title : (j.via || 'Google').replace(/^via\s+/i, ''),
-      category: categorize(j.title || ''),
       link: apply ? apply.link : j.share_link,
     };
   });
+}
+
+async function fromGoogleJobs(key) {
+  const settled = await Promise.allSettled(SEARCHES.map((s) => searchGoogleJobs(key, s)));
+  const seen = new Set();
+  const jobs = [];
+  for (const r of settled) {
+    if (r.status !== 'fulfilled') continue;
+    for (const job of r.value) {
+      const id = `${job.title}|${job.company}`.toLowerCase();
+      if (seen.has(id)) continue;
+      seen.add(id);
+      jobs.push(job);
+    }
+  }
+  if (!jobs.length) throw new Error('Google Jobs: no results');
+  return jobs;
 }
 
 module.exports = async function handler(req, res) {
