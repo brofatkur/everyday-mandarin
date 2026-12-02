@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Everyday Mandarin - Study in Taiwan - Study in China</title>
+  <meta name="keywords" content="study in china,study in taiwan,sekolah bahasa china,sekolah bahasa taiwan,kursus mandarin china,kursus mandarin taiwan,sma china,sma taiwan,s1 s2 china,s1 s2 taiwan, legalisir taiwan teto,legalisir kedutaan china,penerjemah mandarin tersumpah,mandarin" />
+  <meta name="description" content="Sekolah/study in Taiwan/China?Tel:081399933100.Bahasa Mandarin,SMA,S1,S2 di China/Taiwan,interview visa Taiwan,cari rumah di Taiwan,sekolah bagus di China/Taiwan,legalisir TETO/kedutaan China." />
+  <meta name="theme-color" content="#c8201b" />
+  <link rel="icon" href="assets/Logo_EM_Website.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@700;900&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --red: #c8201b;
+      --red-dark: #8f1512;
+      --blue: #1d3fa6;
+      --gold: #b39a1c;
+      --gold-light: #f3d46b;
+      --ink: #1a1d29;
+      --muted: #5d6275;
+      --line: #e9e4dc;
+      --cream: #fbf7f0;
+      --white: #ffffff;
+      --radius: 18px;
+      --shadow: 0 18px 40px -18px rgba(26, 29, 41, .25);
+      --container: 1180px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+    body { font-family: "Plus Jakarta Sans", system-ui, sans-serif; color: var(--ink); background: var(--white); line-height: 1.65; -webkit-font-smoothing: antialiased; }
+    img { max-width: 100%; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    .container { width: min(100% - 40px, var(--container)); margin-inline: auto; }
+    .cn { font-family: "Noto Serif SC", serif; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 10px; font-size: .78rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--red); }
+    .eyebrow::before { content: ""; width: 28px; height: 2px; background: currentColor; }
+    .section { padding: 96px 0; }
+    .section-head { max-width: 720px; margin-bottom: 48px; }
+    .section-head h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.2; font-weight: 800; margin-top: 12px; letter-spacing: -.02em; }
+    .section-head p { color: var(--muted); margin-top: 14px; font-size: 1.05rem; }
+    .center { text-align: center; margin-inline: auto; }
+    .center .eyebrow::after { content: ""; width: 28px; height: 2px; background: currentColor; }
+
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 10px; padding: 14px 24px; border-radius: 999px; font-weight: 700; font-size: .95rem; transition: transform .2s, box-shadow .2s, background .2s; border: 2px solid transparent; cursor: pointer; }
+    .btn:hover { transform: translateY(-2px); }
+    .btn-primary { background: var(--red); color: #fff; box-shadow: 0 12px 24px -10px rgba(200, 32, 27, .6); }
+    .btn-primary:hover { background: var(--red-dark); }
+    .btn-ghost { border-color: rgba(255,255,255,.5); color: #fff; }
+    .btn-ghost:hover { background: rgba(255,255,255,.12); }
+    .btn svg { width: 18px; height: 18px; }
+
+    /* Topbar */
+    .topbar { background: var(--ink); color: #d8dae3; font-size: .82rem; }
+    .topbar .container { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 9px 0; flex-wrap: wrap; }
+    .topbar a { display: inline-flex; align-items: center; gap: 6px; }
+    .topbar a:hover { color: var(--gold-light); }
+    .topbar .group { display: flex; gap: 22px; flex-wrap: wrap; }
+    .topbar svg { width: 14px; height: 14px; }
+
+    /* Header */
+    .header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); transition: box-shadow .2s; }
+    .header.scrolled { box-shadow: 0 8px 24px -16px rgba(0,0,0,.3); }
+    .header .container { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+    .logo img { height: 54px; width: auto; }
+    .nav { display: flex; align-items: center; gap: 4px; }
+    .nav a { white-space: nowrap; padding: 10px 14px; border-radius: 10px; font-weight: 600; font-size: .92rem; color: #333848; transition: color .2s, background .2s; }
+    .nav a:hover, .nav a.active { color: var(--red); background: #fdf0ef; }
+    .nav .btn { margin-left: 10px; padding: 11px 20px; color: #fff; }
+    .nav .btn:hover { color: #fff; background: var(--red-dark); }
+    .menu-toggle { display: none; width: 44px; height: 44px; border: 1px solid var(--line); background: #fff; border-radius: 12px; cursor: pointer; align-items: center; justify-content: center; }
+    .menu-toggle span, .menu-toggle span::before, .menu-toggle span::after { display: block; width: 20px; height: 2px; background: var(--ink); border-radius: 2px; position: relative; transition: .25s; }
+    .menu-toggle span::before, .menu-toggle span::after { content: ""; position: absolute; left: 0; }
+    .menu-toggle span::before { top: -6px; }
+    .menu-toggle span::after { top: 6px; }
+    .menu-open .menu-toggle span { background: transparent; }
+    .menu-open .menu-toggle span::before { top: 0; transform: rotate(45deg); }
+    .menu-open .menu-toggle span::after { top: 0; transform: rotate(-45deg); }
+
+    /* Hero */
+    .hero { position: relative; color: #fff; overflow: hidden; background: #160b0b; }
+    .hero-bg { position: absolute; inset: 0; background: url("assets/hero-taipei.jpg") center 40% / cover no-repeat; transform: scale(1.05); }
+    .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(100deg, rgba(20,8,8,.93) 0%, rgba(80,12,10,.82) 45%, rgba(20,8,8,.35) 100%); }
+    .hero .container { position: relative; z-index: 2; display: grid; grid-template-columns: 1.25fr .9fr; gap: 56px; align-items: center; padding: 96px 0 110px; }
+    .hero-tag { display: inline-flex; gap: 10px; align-items: center; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.2); padding: 7px 16px 7px 8px; border-radius: 999px; font-size: .85rem; font-weight: 600; }
+    .hero-tag b { background: var(--red); padding: 3px 10px; border-radius: 999px; font-size: .75rem; letter-spacing: .06em; }
+    .hero h1 { font-size: clamp(2.4rem, 5.6vw, 4.2rem); line-height: 1.05; font-weight: 800; letter-spacing: -.03em; margin: 22px 0 18px; }
+    .hero h1 em { font-style: normal; color: var(--gold-light); }
+    .hero .lead { font-size: clamp(1.1rem, 2vw, 1.35rem); color: #e8e3e0; font-weight: 500; }
+    .hero .lead strong { color: #fff; display: block; margin-top: 4px; font-size: 1.15em; }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 34px; }
+    .hero-watermark { position: absolute; right: -40px; bottom: -80px; font-size: 380px; line-height: 1; color: rgba(255,255,255,.05); z-index: 1; pointer-events: none; }
+
+    .hero-card { background: rgba(255,255,255,.97); color: var(--ink); border-radius: 24px; padding: 30px; box-shadow: 0 30px 60px -20px rgba(0,0,0,.5); }
+    .hero-card h3 { font-size: 1.1rem; font-weight: 800; display: flex; align-items: center; gap: 10px; }
+    .hero-card h3::before { content: "想"; font-family: "Noto Serif SC", serif; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; background: var(--red); color: #fff; font-size: 1rem; }
+    .hero-card ul { margin: 18px 0 22px; display: grid; gap: 12px; }
+    .hero-card li { display: flex; gap: 12px; font-size: .93rem; font-weight: 500; color: #383d4f; }
+    .hero-card li::before { content: ""; flex: 0 0 20px; height: 20px; margin-top: 2px; border-radius: 50%; background: #fdecea url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23c8201b' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12l5 5L20 7'/%3E%3C/svg%3E") center / 11px no-repeat; }
+    .hero-card .handle { border-top: 1px dashed var(--line); padding-top: 18px; font-size: .88rem; color: var(--muted); }
+    .hero-card .handle strong { display: block; font-size: 1.5rem; color: var(--red); font-weight: 800; letter-spacing: -.01em; margin-top: 4px; }
+
+    /* Club band */
+    .club { background: linear-gradient(120deg, var(--red-dark), var(--red)); color: #fff; position: relative; overflow: hidden; }
+    .club::before { content: "华"; position: absolute; left: -30px; top: -60px; font-family: "Noto Serif SC", serif; font-size: 300px; color: rgba(255,255,255,.06); line-height: 1; }
+    .club .container { position: relative; display: grid; grid-template-columns: auto 1fr auto; gap: 40px; align-items: center; padding: 44px 0; }
+    .club .stat { font-size: clamp(2.6rem, 5vw, 3.6rem); font-weight: 800; line-height: 1; color: var(--gold-light); }
+    .club .stat small { display: block; font-size: .9rem; color: #ffd9d6; font-weight: 600; margin-top: 8px; }
+    .club h3 { font-size: 1.25rem; font-weight: 700; }
+    .club h3 em { color: var(--gold-light); }
+    .club p { color: #ffe3e0; font-size: .95rem; margin-top: 8px; max-width: 640px; }
+    .club .btn { background: #fff; color: var(--red); white-space: nowrap; }
+
+    /* Services */
+    .services { background: var(--cream); }
+    .service-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; }
+    .service { background: #fff; border-radius: var(--radius); padding: 30px 26px; border: 1px solid var(--line); transition: transform .25s, box-shadow .25s, border-color .25s; display: flex; flex-direction: column; }
+    .service:hover { transform: translateY(-6px); box-shadow: var(--shadow); border-color: transparent; }
+    .service .icon { width: 72px; height: 52px; border-radius: 10px; overflow: hidden; box-shadow: 0 6px 16px -8px rgba(0,0,0,.4); margin-bottom: 22px; }
+    .service .icon img { width: 100%; height: 100%; object-fit: cover; }
+    .service .icon.glyph { display: grid; place-items: center; font-family: "Noto Serif SC", serif; font-size: 1.7rem; color: #fff; }
+    .service h3 { font-size: 1.15rem; font-weight: 800; line-height: 1.35; }
+    .service .more { margin-top: auto; padding-top: 18px; font-weight: 700; font-size: .88rem; color: var(--red); display: inline-flex; align-items: center; gap: 6px; }
+    .service:hover .more { gap: 10px; }
+
+    /* Golden Tips */
+    .tips .container { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; align-items: start; }
+    .tips-intro { position: sticky; top: 110px; }
+    .tips-intro .quote { margin-top: 24px; padding: 24px; border-radius: var(--radius); background: var(--ink); color: #d7d9e2; font-size: .98rem; position: relative; }
+    .tips-intro .quote::before { content: "中"; position: absolute; right: 18px; bottom: 6px; font-family: "Noto Serif SC", serif; font-size: 72px; color: rgba(255,255,255,.07); line-height: 1; }
+    .gold { background: linear-gradient(90deg, #b8901c, #e7c14b); -webkit-background-clip: text; background-clip: text; color: transparent; }
+    .tip-list { display: grid; gap: 12px; counter-reset: tip; }
+    .tip-list li { counter-increment: tip; display: flex; gap: 18px; padding: 18px 22px; border-radius: 14px; border: 1px solid var(--line); background: #fff; font-weight: 500; font-size: .97rem; transition: border-color .2s, background .2s; }
+    .tip-list li:hover { border-color: #e9c96a; background: #fffcf3; }
+    .tip-list li::before { content: counter(tip, decimal-leading-zero); font-weight: 800; color: var(--gold); font-size: .9rem; min-width: 24px; padding-top: 2px; }
+    .tip-list a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
+
+    /* About */
+    .about { background: var(--cream); }
+    .about-top { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; margin-bottom: 56px; }
+    .about-top blockquote { font-size: 1.25rem; font-weight: 700; line-height: 1.5; color: #24603a; border-left: 4px solid #2f8f4e; padding-left: 22px; }
+    .about-top blockquote cite { display: block; margin-top: 10px; font-size: .9rem; font-weight: 600; color: var(--muted); font-style: italic; }
+    .about-top p { color: #3a3f52; font-size: 1.03rem; }
+    .counter-row { display: flex; gap: 14px; margin-top: 24px; flex-wrap: wrap; }
+    .counter { background: #fff; border-radius: 14px; padding: 16px 20px; border: 1px solid var(--line); flex: 1; min-width: 140px; }
+    .counter b { display: block; font-size: 1.9rem; font-weight: 800; color: var(--red); line-height: 1.1; }
+    .counter span { font-size: .82rem; color: var(--muted); font-weight: 600; }
+    .gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; }
+    .gallery figure { border-radius: var(--radius); overflow: hidden; background: #fff; box-shadow: var(--shadow); cursor: zoom-in; }
+    .gallery .ph { aspect-ratio: 4 / 3; overflow: hidden; }
+    .gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+    .gallery figure:hover img { transform: scale(1.06); }
+    .gallery figcaption { padding: 14px 16px; font-size: .85rem; font-weight: 700; }
+    .benefits { margin-top: 56px; background: #fff; border-radius: 24px; padding: 36px; border: 1px solid var(--line); display: grid; grid-template-columns: 260px 1fr; gap: 32px; align-items: center; }
+    .benefits h3 { font-size: 1.4rem; font-weight: 800; }
+    .benefits ul { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 28px; }
+    .benefits li { display: flex; gap: 10px; font-weight: 500; color: #34394b; }
+    .benefits li::before { content: "✓"; color: #fff; background: #2f8f4e; width: 22px; height: 22px; flex: 0 0 22px; border-radius: 50%; display: grid; place-items: center; font-size: .72rem; font-weight: 800; margin-top: 2px; }
+
+    /* Album band */
+    .album-band { background: var(--ink); color: #fff; }
+    .album-band .container { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 40px 0; }
+    .album-band p { font-size: 1.08rem; color: #d7d9e2; max-width: 760px; }
+    .album-band p strong { color: var(--gold-light); }
+
+    /* Info: jobs + news */
+    .info-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; }
+    .card { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 32px; }
+    .card h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 22px; display: flex; align-items: center; gap: 10px; }
+    .card h3 .cn { color: var(--red); }
+    .banners { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
+    .banners a { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); transition: transform .2s, box-shadow .2s; background: #fff; }
+    .banners a:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .banners img { width: 100%; }
+    .news-list li { padding: 16px 0; border-bottom: 1px solid var(--line); }
+    .news-list li:last-child { border-bottom: 0; }
+    .news-list time { font-size: .78rem; font-weight: 600; color: var(--gold); letter-spacing: .04em; }
+    .news-list a { display: block; font-weight: 700; margin-top: 2px; transition: color .2s; }
+    .news-list a:hover { color: var(--red); }
+    .link-more { display: inline-flex; margin-top: 16px; font-weight: 700; color: var(--red); font-size: .9rem; }
+
+    /* Contact */
+    .contact { background: linear-gradient(180deg, #fff 0, #fff 30%, var(--cream) 30%); }
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1fr; border-radius: 28px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(26,29,41,.35); background: #12141c; color: #fff; }
+    .contact-photo { position: relative; min-height: 380px; }
+    .contact-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .contact-info { padding: 48px; }
+    .contact-info .eyebrow { color: var(--gold-light); }
+    .contact-info h2 { font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 800; margin: 10px 0 26px; line-height: 1.2; }
+    .contact-list { display: grid; gap: 18px; }
+    .contact-list li { display: flex; gap: 16px; align-items: flex-start; }
+    .contact-list .ic { flex: 0 0 44px; height: 44px; border-radius: 12px; background: rgba(255,255,255,.08); display: grid; place-items: center; color: var(--gold-light); }
+    .contact-list .ic svg { width: 20px; height: 20px; }
+    .contact-list small { display: block; font-size: .75rem; text-transform: uppercase; letter-spacing: .12em; color: #9a9fb2; font-weight: 700; }
+    .contact-list b, .contact-list a { font-weight: 600; color: #fff; }
+    .contact-list a:hover { color: var(--gold-light); }
+    .contact-note { margin-top: 26px; padding: 16px 18px; border-radius: 14px; background: rgba(243,212,107,.1); border: 1px solid rgba(243,212,107,.3); color: var(--gold-light); font-size: .9rem; font-weight: 600; }
+    .contact-note span { display: block; color: #d0d2dc; font-weight: 500; margin-top: 4px; }
+    .contact-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 26px; }
+
+    /* Search + social */
+    .explore { padding: 72px 0 88px; background: var(--cream); text-align: center; }
+    .explore h3 { font-size: clamp(1.2rem, 2.4vw, 1.6rem); font-weight: 800; }
+    .search { margin: 24px auto 0; max-width: 620px; display: flex; background: #fff; border-radius: 999px; padding: 6px; border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .search input { flex: 1; border: 0; outline: 0; padding: 0 20px; font: inherit; font-size: 1rem; background: transparent; min-width: 0; }
+    .socials { display: flex; justify-content: center; gap: 12px; margin-top: 30px; flex-wrap: wrap; }
+    .socials a { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; background: #fff; border: 1px solid var(--line); font-weight: 600; font-size: .9rem; transition: .2s; }
+    .socials a:hover { border-color: var(--red); color: var(--red); }
+    .socials svg { width: 18px; height: 18px; }
+
+    /* Footer */
+    .footer { background: #0d0f15; color: #9a9fb2; padding: 56px 0 28px; font-size: .9rem; }
+    .footer-top { display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 40px; padding-bottom: 36px; border-bottom: 1px solid rgba(255,255,255,.08); }
+    .footer-logo { background: #fff; display: inline-block; padding: 10px 14px; border-radius: 12px; }
+    .footer-logo img { height: 52px; }
+    .footer h4 { color: #fff; font-size: .95rem; margin-bottom: 14px; }
+    .footer li { margin-bottom: 8px; }
+    .footer a:hover { color: #fff; }
+    .footer-bottom { padding-top: 22px; display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+
+    .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 60px; height: 60px; border-radius: 50%; background: #25d366; color: #fff; display: grid; place-items: center; box-shadow: 0 12px 28px -8px rgba(37,211,102,.7); transition: transform .2s; }
+    .wa-float:hover { transform: scale(1.08); }
+    .wa-float svg { width: 32px; height: 32px; }
+
+    .lightbox { position: fixed; inset: 0; background: rgba(0,0,0,.9); z-index: 100; display: none; align-items: center; justify-content: center; padding: 20px; cursor: zoom-out; }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-height: 90vh; border-radius: 12px; }
+
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity .7s ease, transform .7s ease; }
+    .reveal.in { opacity: 1; transform: none; }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery { grid-template-columns: repeat(2, 1fr); }
+      .hero .container { grid-template-columns: 1fr; gap: 40px; }
+      .club .container { grid-template-columns: 1fr; gap: 18px; text-align: left; }
+    }
+    @media (max-width: 1120px) {
+      .menu-toggle { display: inline-flex; }
+      .nav { position: fixed; top: 76px; left: 0; right: 0; background: #fff; flex-direction: column; align-items: stretch; padding: 14px 20px 24px; gap: 4px; border-bottom: 1px solid var(--line); box-shadow: 0 20px 30px -20px rgba(0,0,0,.3); transform: translateY(-12px); opacity: 0; visibility: hidden; transition: .25s; }
+      .menu-open .nav { transform: none; opacity: 1; visibility: visible; }
+      .nav a { padding: 14px 12px; font-size: 1rem; }
+      .nav .btn { margin: 10px 0 0; }
+    }
+    @media (max-width: 920px) {
+      .tips .container, .about-top, .info-grid, .contact-wrap, .benefits { grid-template-columns: 1fr; }
+      .tips .container { gap: 36px; }
+      .tips-intro { position: static; }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+      .footer-top > :first-child { grid-column: 1 / -1; }
+      .album-band .container { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 600px) {
+      .section { padding: 68px 0; }
+      .container { width: min(100% - 32px, var(--container)); }
+      .topbar .hide-sm { display: none; }
+      .topbar .container { justify-content: center; }
+      .header .container { height: 68px; }
+      .nav { top: 68px; }
+      .logo img { height: 46px; }
+      .hero .container { padding: 64px 0 72px; }
+      .hero-actions .btn { flex: 1 1 100%; }
+      .hero-card { padding: 24px; }
+      .service-grid, .gallery, .benefits ul, .banners { grid-template-columns: 1fr; }
+      .banners { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .benefits { padding: 26px; }
+      .card { padding: 24px; }
+      .contact-info { padding: 32px 24px; }
+      .contact-photo { min-height: 240px; }
+      .contact-actions .btn { flex: 1 1 100%; }
+      .footer-top { grid-template-columns: 1fr; }
+      .footer-bottom { flex-direction: column; text-align: center; }
+      .search .btn { padding: 12px 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container">
+      <div class="group">
+        <a href="tel:+622168599100"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><span class="cn">中文请直拨：</span>+62-21-685 99100</a>
+        <a href="mailto:info@everydaymandarin.com" class="hide-sm"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg>info@everydaymandarin.com</a>
+      </div>
+      <div class="group hide-sm">
+        <a href="https://wa.me/6281399933100" target="_blank" rel="noopener">WhatsApp: +62-813 999 33100</a>
+        <span>LINE/IG/WeChat/FB: @everydaymandarin</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container">
+      <a href="#home" class="logo" aria-label="Everyday Mandarin - Home"><img src="assets/logo-em.png" alt="Everyday Mandarin 天天华信" /></a>
+      <nav class="nav" id="nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#study">Study in China &amp; Taiwan</a>
+        <a href="#album">Album</a>
+        <a href="#lowongan">Lowongan Kerja Mandarin</a>
+        <a href="#contact">Contact Us</a>
+        <a href="https://wa.me/6281399933100" target="_blank" rel="noopener" class="btn btn-primary">Konsultasi Gratis</a>
+      </nav>
+      <button class="menu-toggle" id="menuToggle" aria-label="Buka menu" aria-expanded="false"><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-bg"></div>
+      <div class="hero-watermark cn">天天</div>
+      <div class="container">
+        <div>
+          <span class="hero-tag"><b>EM</b> Everyday Mandarin · 天天华信</span>
+          <h1>Study in <em>China</em> &amp; <em>Taiwan</em></h1>
+          <p class="lead">Apa 17 perbedaan terbesar antara China &amp; Taiwan?<strong>Ask Everyday Mandarin!</strong></p>
+          <div class="hero-actions">
+            <a href="https://wa.me/6281399933100" target="_blank" rel="noopener" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.3-1.7a11.8 11.8 0 0 0 5.7 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></svg>
+              WhatsApp +62-813 999 33100
+            </a>
+            <a href="#study" class="btn btn-ghost">Lihat Layanan Kami</a>
+          </div>
+        </div>
+
+        <div class="hero-card reveal">
+          <h3>Mau:</h3>
+          <ul>
+            <li><span>Belajar Mandarin GRATIS untuk ngobrol dengan orang China/Taiwan?</span></li>
+            <li><span>Info sekolah ke China/Taiwan? Mana yang lebih bagus?</span></li>
+            <li><span>Berita unik dari China/Taiwan?</span></li>
+            <li><span>Mp3 <em>Mandarin conversation</em> Gratis untuk <em>business trip</em>?</span></li>
+            <li><span>Info lowongan kerja bagi Anda yang bisa Mandarin?</span></li>
+          </ul>
+          <div class="handle">
+            Dapatkan semua dengan <em>add Everyday Mandarin LINE/IG/WeChat/FB</em>:
+            <strong>@everydaymandarin</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CLUB -->
+    <section class="club">
+      <div class="container">
+        <div class="stat">40,000<small>-an <em>EMers</em></small></div>
+        <div>
+          <h3>Gabung <em>Mandarin Club</em> terbesar di Indonesia dengan 40,000-an <em>EMers</em></h3>
+          <p>Di sini Anda bisa <em>download</em> mp3 belajar percakapan Mandarin dengan gratis, mencari komunitas Mandarin, 77 humor, budaya, legenda, mitos Mandarin, kuliah, sekolah bahasa ke China/Taiwan, kursus Mandarin, mencari pekerjaan Mandarin, dsb.</p>
+        </div>
+        <a href="https://wa.me/6281399933100" target="_blank" rel="noopener" class="btn">WhatsApp/Tel: +62-813 999 33100</a>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="study">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Our Services</span>
+          <h2>Layanan Everyday Mandarin</h2>
+        </div>
+        <div class="service-grid">
+          <a href="#contact" class="service reveal">
+            <div class="icon"><img src="assets/cnflag.gif" alt="Sekolah di China Taiwan" /></div>
+            <h3>Study in China</h3>
+            <span class="more">Selengkapnya →</span>
+          </a>
+          <a href="#contact" class="service reveal">
+            <div class="icon"><img src="assets/twflag.gif" alt="Sekolah di China Taiwan" /></div>
+            <h3>Study in Taiwan</h3>
+            <span class="more">Selengkapnya →</span>
+          </a>
+          <a href="#contact" class="service reveal">
+            <div class="icon glyph" style="background:var(--blue)">学</div>
+            <h3>Mandarin Training</h3>
+            <span class="more">Selengkapnya →</span>
+          </a>
+          <a href="http://www.facebook.com/legalisirtaiwanchina" target="_blank" rel="noopener" class="service reveal">
+            <div class="icon glyph" style="background:var(--gold)">译</div>
+            <h3>Penerjemah Tersumpah Mandarin &amp; Legalisir di Kedutaan China/Taiwan</h3>
+            <span class="more">Selengkapnya →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- GOLDEN TIPS -->
+    <section class="section tips">
+      <div class="container">
+        <div class="tips-intro reveal">
+          <span class="eyebrow">Golden Tips</span>
+          <div class="section-head" style="margin-bottom:0">
+            <h2>Dapatkan <span class="gold">Golden Tips</span> kami yang dijamin hanya Anda temui di Everyday Mandarin</h2>
+          </div>
+          <div class="quote">Di China/Taiwan, nama jalan, menu restoran, petunjuk MRT dan bis, surat pendaftaran sekolah dan kontrak asrama semua menggunakan tulisan Mandarin. Seisi kota menggunakan tulisan Mandarin yang tidak dimengerti orang Indonesia yang pertama kali ke China/Taiwan.</div>
+        </div>
+        <ol class="tip-list reveal">
+          <li><span>Data online ter-<em>update</em> nama universitas dengan jurusan terbaik.</span></li>
+          <li><span>Pengurusan visa, izin tinggal, dan izin buka rek bank di instansi pemerintah kota tujuan.</span></li>
+          <li><span>17 detik pertama yang pasti membuat kawan orang China/Taiwan akan mengingat Anda selamanya dalam kesan positif!</span></li>
+          <li><span>Video: <a href="http://www.youtube.com/watch?v=p6DX0tn0yhg" target="_blank" rel="noopener">15 Cara Ekspres Mencari Teman Orang China/Taiwan</a>.</span></li>
+          <li><span>13 Hal yang Tidak Disukai orang China/Taiwan.</span></li>
+          <li><span>207 Percakapan Mandarin selama di China/Taiwan: Cara beli makan, ke salon, isi pulsa HP, cara ke dokter, cara berkenalan dengan orang, bertanya jalan, dsb.</span></li>
+          <li><span>Cara cari kerja berizin di China/Taiwan dengan gaji lebih dari Rp 15 juta/bulan. Klik sini: <a href="http://i1152.photobucket.com/albums/p489/everydaymandarin/GajiNT47971Rp158JtperBulan.jpg" target="_blank" rel="noopener">Bukti Kontrak Kerja Konsultan Kami di Taiwan</a>.</span></li>
+          <li><span><a href="http://everydaymandarin.webs.com/Tabu%20ChinaTaiwan.pdf" target="_blank" rel="noopener">Tabu &amp; budaya</a> (klik kanan lalu <em>save as</em>) yang disukai dan tidak disukai orang China/Taiwan.</span></li>
+          <li><span>Barang yang harus dan jangan dibawa.</span></li>
+          <li><span>Cara transfer uang ke China/Taiwan.</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about">
+      <div class="container">
+        <div class="about-top">
+          <div class="reveal">
+            <span class="eyebrow">Tentang Kami</span>
+            <blockquote style="margin-top:18px">Ada 6.912 bahasa yang digunakan di seluruh dunia. Mandarin adalah bahasa yang paling banyak digunakan oleh populasi orang dunia<cite>— ethnologue.com</cite></blockquote>
+          </div>
+          <div class="reveal">
+            <p>Everyday Mandarin (EM) Jakarta telah mengirim 5.275 siswa Indonesia (<em>updated</em>: Maret 2019) ke seluruh China dan Taiwan untuk belajar bahasa Mandarin. Kota-kota tujuan utama di China adalah Beijing, Guangzhou, dan Shanghai. Kota-kota favorit di Taiwan adalah Taipei, Taichung, Kaohsiung, dan Tainan.</p>
+            <div class="counter-row">
+              <div class="counter"><b>5.275</b><span>Siswa dikirim (Maret 2019)</span></div>
+              <div class="counter"><b>3</b><span>Kota utama di China</span></div>
+              <div class="counter"><b>4</b><span>Kota favorit di Taiwan</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery">
+          <figure class="reveal"><div class="ph"><img src="assets/Study_in_taiwan_2.JPG" alt="Taiwan - EM Group's Briefing Session" loading="lazy" /></div><figcaption>Taiwan - EM Group's Briefing Session</figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="assets/e6.JPG" alt="Guangzhou - EM Group at Beijing Pedestrian Road" loading="lazy" /></div><figcaption>Guangzhou - EM Group at Beijing Pedestrian Road</figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="assets/5.JPG" alt="Taiwan - EM Group at MRT Station" loading="lazy" /></div><figcaption>Taiwan - EM Group at MRT Station</figcaption></figure>
+          <figure class="reveal"><div class="ph"><img src="assets/Taiwan2.JPG" alt="Taiwan - EM Group Upon Arrival in Taiwan" loading="lazy" /></div><figcaption>Taiwan - EM Group Upon Arrival in Taiwan</figcaption></figure>
+        </div>
+
+        <div class="benefits reveal">
+          <h3>Anda bisa mendapatkan:</h3>
+          <ul>
+            <li>Informasi beasiswa</li>
+            <li>Konsultasi pendidikan di China &amp; Taiwan</li>
+            <li>Penjelasan tentang sekolah di China &amp; Taiwan</li>
+            <li>Pengalaman belajar (<em>study</em>) di China &amp; Taiwan</li>
+            <li>Pengenalan budaya dan kebiasaan orang China &amp; Taiwan</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALBUM -->
+    <section class="album-band" id="album">
+      <div class="container">
+        <p>Klik <strong>Album</strong> untuk melihat artikel festival China, legenda, ilmu, humor Mandarin, dan web-web populer Mandarin.</p>
+        <a href="http://www.facebook.com/pages/Jakarta-Indonesia/Everyday-Mandarin/114322364504" target="_blank" rel="noopener" class="btn btn-primary">Album</a>
+      </div>
+    </section>
+
+    <!-- LOWONGAN + NEWS -->
+    <section class="section" id="lowongan">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Info Terbaru</span>
+          <h2>Lowongan Kerja Mandarin &amp; News</h2>
+        </div>
+        <div class="info-grid">
+          <div class="card reveal">
+            <h3><span class="cn">招聘</span> Lowongan Kerja Mandarin &amp; Visa</h3>
+            <div class="banners">
+              <a href="https://wa.me/6281399933100" target="_blank" rel="noopener"><img src="assets/solidsteel2.jpg" alt="PT. Solid Super Steel - Vacancy Penerjemah Mandarin" loading="lazy" /></a>
+              <a href="https://wa.me/6281399933100" target="_blank" rel="noopener"><img src="assets/shineking3.jpg" alt="Shineking China Company - Vacancy Sales Staff & Accountant" loading="lazy" /></a>
+              <a href="https://wa.me/6281399933100" target="_blank" rel="noopener"><img src="assets/bisa.JPG" alt="Visa China Rp 570.000 - Visa Taiwan Rp 510.000" loading="lazy" /></a>
+            </div>
+          </div>
+          <div class="card reveal">
+            <h3><span class="cn">新闻</span> News</h3>
+            <ul class="news-list">
+              <li><time>2012-12-04 00:24:16</time><a href="https://www.everydaymandarin.com/news/read/29" target="_blank" rel="noopener">Apa Beda Yuan, Kuai, RMB, dan Yen?</a></li>
+              <li><time>2012-10-16 17:14:52</time><a href="https://www.everydaymandarin.com/news/read/28" target="_blank" rel="noopener">Berita Ahok Jadi Wagub DKI Masuk Chinanews</a></li>
+              <li><time>2012-09-25 13:04:22</time><a href="https://www.everydaymandarin.com/news/read/27" target="_blank" rel="noopener">Kapan dan Arti "Haiya Ahok" Digunakan Orang Tiongkok?</a></li>
+              <li><time>2012-04-02 12:21:12</time><a href="https://www.everydaymandarin.com/news/read/26" target="_blank" rel="noopener">Bocah China 4 Tahun Dipaksa Lari Telanjang di Salju</a></li>
+              <li><time>2012-03-30 13:29:54</time><a href="https://www.everydaymandarin.com/news/read/24" target="_blank" rel="noopener">Aksi Unik Seniman China</a></li>
+            </ul>
+            <a href="https://www.everydaymandarin.com/news/archive" target="_blank" rel="noopener" class="link-more">More News →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-wrap reveal">
+          <div class="contact-photo"><img src="assets/study_in_china_office.jpg" alt="Everyday Mandarin-Study in China" loading="lazy" /></div>
+          <div class="contact-info">
+            <span class="eyebrow">Call Now</span>
+            <h2>Everyday Mandarin (EM) Jakarta</h2>
+            <ul class="contact-list">
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+                <div><small>Alamat</small><b>GreenBay Pluit Tower B/LGM/6<br />Jl. Pluit Karang Ayu (Samping PLTU Muara Karang) Jakarta, Indonesia</b></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
+                <div><small>Tel/WA</small><a href="tel:+6281399933100">+62-813 999 33100</a><br /><small style="margin-top:6px">中文请直拨</small><a href="tel:+622168599100">+62-21-685 99100</a></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.5 8.5 0 0 1-3.8-.9L3 21l1.9-5.1A8.4 8.4 0 0 1 12 3.1a8.4 8.4 0 0 1 9 8.4z"/></svg></span>
+                <div><small>LINE/IG/WeChat/FB</small><b>@everydaymandarin</b></div>
+              </li>
+              <li>
+                <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 6-10 7L2 6"/></svg></span>
+                <div><small>Email</small><a href="mailto:info@everydaymandarin.com">info@everydaymandarin.com</a></div>
+              </li>
+            </ul>
+            <div class="contact-note">(Cara tercepat, kami sarankan Anda langsung telepon kami dibanding via email)<span>Jika email Anda belum dibalas, mohon <u>telepon</u> kami.</span></div>
+            <div class="contact-actions">
+              <a href="https://wa.me/6281399933100" target="_blank" rel="noopener" class="btn btn-primary">Chat WhatsApp</a>
+              <a href="tel:+6281399933100" class="btn btn-ghost">Telepon Sekarang</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPLORE -->
+    <section class="explore">
+      <div class="container reveal">
+        <h3>Pengen tahu banyak tentang CHINA &amp; TAIWAN? Semua ada di sini:</h3>
+        <form class="search" action="https://www.google.com/search" method="get" target="_blank">
+          <input type="hidden" name="sitesearch" value="everydaymandarin.com" />
+          <input type="search" name="q" placeholder="Cari info China & Taiwan..." aria-label="Cari" />
+          <button class="btn btn-primary" type="submit">Search</button>
+        </form>
+        <div class="socials">
+          <a href="http://www.facebook.com/pages/Jakarta-Indonesia/Everyday-Mandarin/114322364504" target="_blank" rel="noopener" title="Everyday Mandarin's Facebook Page">
+            <svg viewBox="0 0 24 24" fill="#1877f2"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v2.9h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg>
+            Follow us on Facebook
+          </a>
+          <a href="http://www.facebook.com/legalisirtaiwanchina" target="_blank" rel="noopener">Legalisir Taiwan China</a>
+          <a href="http://www.youtube.com/watch?v=p6DX0tn0yhg" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="#ff0000"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg>
+            YouTube
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <span class="footer-logo"><img src="assets/logo-em.png" alt="Everyday Mandarin" /></span>
+          <p style="margin-top:16px;max-width:360px">Study in China &amp; Taiwan, Mandarin Training, Penerjemah Tersumpah Mandarin &amp; Legalisir di Kedutaan China/Taiwan.</p>
+        </div>
+        <div>
+          <h4>Menu</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#study">Study in China &amp; Taiwan</a></li>
+            <li><a href="#album">Album</a></li>
+            <li><a href="#lowongan">Lowongan Kerja Mandarin</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact Us</h4>
+          <ul>
+            <li>GreenBay Pluit Tower B/LGM/6, Jl. Pluit Karang Ayu, Jakarta</li>
+            <li><a href="https://wa.me/6281399933100" target="_blank" rel="noopener">Tel/WA: +62-813 999 33100</a></li>
+            <li><a href="mailto:info@everydaymandarin.com">info@everydaymandarin.com</a></li>
+            <li>LINE/IG/WeChat/FB: @everydaymandarin</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Everyday Mandarin 2019</span>
+        <span><a href="http://www.lintasglobal.com" target="_blank" rel="noopener">Powered By SLG</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/6281399933100" class="wa-float" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.8 9.8 0 1 1 12 21.8zm8.4-18.2A11.8 11.8 0 0 0 1.7 17.8L0 24l6.3-1.7a11.8 11.8 0 0 0 5.7 1.4A11.8 11.8 0 0 0 20.4 3.6z"/></svg>
+  </a>
+
+  <div class="lightbox" id="lightbox"><img alt="" /></div>
+
+  <script>
+    const body = document.body;
+    const toggle = document.getElementById('menuToggle');
+    const header = document.getElementById('header');
+
+    toggle.addEventListener('click', () => {
+      const open = body.classList.toggle('menu-open');
+      toggle.setAttribute('aria-expanded', open);
+    });
+    document.querySelectorAll('.nav a').forEach(a => a.addEventListener('click', () => {
+      body.classList.remove('menu-open');
+      toggle.setAttribute('aria-expanded', false);
+    }));
+
+    window.addEventListener('scroll', () => header.classList.toggle('scrolled', scrollY > 10), { passive: true });
+
+    const navLinks = [...document.querySelectorAll('.nav a[href^="#"]')];
+    const spy = new IntersectionObserver(entries => {
+      entries.forEach(e => {
+        if (!e.isIntersecting) return;
+        navLinks.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    navLinks.forEach(l => { const s = document.querySelector(l.getAttribute('href')); if (s) spy.observe(s); });
+
+    const io = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: .12 });
+    document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+    const lb = document.getElementById('lightbox');
+    document.querySelectorAll('.gallery figure').forEach(f => f.addEventListener('click', () => {
+      const img = f.querySelector('img');
+      lb.querySelector('img').src = img.src;
+      lb.querySelector('img').alt = img.alt;
+      lb.classList.add('open');
+    }));
+    lb.addEventListener('click', () => lb.classList.remove('open'));
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+  </script>
+</body>
+</html>
