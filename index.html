@@ -160,10 +160,24 @@
     .benefits li::before { content: "✓"; color: #fff; background: #2f8f4e; width: 22px; height: 22px; flex: 0 0 22px; border-radius: 50%; display: grid; place-items: center; font-size: .72rem; font-weight: 800; margin-top: 2px; }
 
     /* Album band */
-    .album-band { background: var(--ink); color: #fff; }
-    .album-band .container { display: flex; align-items: center; justify-content: space-between; gap: 30px; padding: 40px 0; }
-    .album-band p { font-size: 1.08rem; color: #d7d9e2; max-width: 760px; }
-    .album-band p strong { color: var(--gold-light); }
+    .album { background: var(--ink); color: #fff; padding: 96px 0; position: relative; overflow: hidden; }
+    .album::before { content: "相册"; position: absolute; left: -20px; bottom: -70px; font-family: "Noto Serif SC", serif; font-size: 260px; line-height: 1; color: rgba(255,255,255,.04); pointer-events: none; }
+    .album .container { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
+    .album .eyebrow { color: var(--gold-light); }
+    .album h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 800; letter-spacing: -.02em; line-height: 1.2; margin: 12px 0 14px; }
+    .album-text p { color: #c9ccd8; font-size: 1.05rem; }
+    .album-handle { display: flex; align-items: center; gap: 14px; margin: 28px 0; padding: 16px 18px; border-radius: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); max-width: 380px; }
+    .album-handle b { display: block; font-size: 1.05rem; }
+    .album-handle span { font-size: .85rem; color: #9a9fb2; }
+    .album-ig, .btn-ig { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285aeb 90%); color: #fff; }
+    .album-ig { flex: 0 0 48px; height: 48px; border-radius: 14px; display: grid; place-items: center; }
+    .album-ig svg { width: 26px; height: 26px; }
+    .btn-ig { box-shadow: 0 12px 24px -10px rgba(214,36,159,.6); }
+    .btn-ig:hover { filter: brightness(1.08); }
+    .album-embed { container-type: inline-size; width: 100%; max-width: 520px; justify-self: end; background: #fff; border-radius: 24px; padding: 8px; box-shadow: 0 40px 80px -30px rgba(0,0,0,.7); }
+    .album-embed iframe { display: block; width: 100%; height: calc(66.7cqw + 165px); border: 0; border-radius: 18px; background: #fff; }
+    .album-fallback { display: block; text-align: center; font-size: .82rem; font-weight: 600; color: var(--muted); padding: 10px 0 4px; }
+    .album-fallback:hover { color: #d6249f; }
 
     /* Info: jobs + news */
     .info-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; }
@@ -333,10 +347,13 @@
       .tips-intro { position: static; }
       .footer-top { grid-template-columns: 1fr 1fr; }
       .footer-top > :first-child { grid-column: 1 / -1; }
-      .album-band .container { flex-direction: column; align-items: flex-start; }
+      .album .container { grid-template-columns: 1fr; gap: 40px; }
+      .album-embed { justify-self: center; }
     }
     @media (max-width: 600px) {
       .section { padding: 68px 0; }
+      .album { padding: 68px 0; }
+      .album-embed { border-radius: 20px; padding: 6px; }
       .container { width: min(100% - 32px, var(--container)); }
       .topbar .hide-sm { display: none; }
       .topbar .container { justify-content: center; }
@@ -546,10 +563,22 @@
     </section>
 
     <!-- ALBUM -->
-    <section class="album-band" id="album">
+    <section class="album" id="album">
       <div class="container">
-        <p>Klik <strong>Album</strong> untuk melihat artikel festival China, legenda, ilmu, humor Mandarin, dan web-web populer Mandarin.</p>
-        <a href="http://www.facebook.com/pages/Jakarta-Indonesia/Everyday-Mandarin/114322364504" target="_blank" rel="noopener" class="btn btn-primary">Album</a>
+        <div class="album-text reveal">
+          <span class="eyebrow">Album · Instagram</span>
+          <h2>Album Everyday Mandarin</h2>
+          <p>Lihat foto dan video terbaru kami: festival China, legenda, ilmu, humor Mandarin, serta cerita seru kehidupan dan kuliah di Taiwan &amp; China.</p>
+          <div class="album-handle">
+            <span class="album-ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+            <div><b>@everydaymandarin</b><span>Instagram resmi Everyday Mandarin</span></div>
+          </div>
+          <a href="https://www.instagram.com/everydaymandarin/" target="_blank" rel="noopener" class="btn btn-ig"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg> Follow di Instagram</a>
+        </div>
+        <div class="album-embed reveal">
+          <iframe src="https://www.instagram.com/everydaymandarin/embed/" title="Instagram @everydaymandarin" loading="lazy" scrolling="no" allowtransparency="true"></iframe>
+          <a class="album-fallback" href="https://www.instagram.com/everydaymandarin/" target="_blank" rel="noopener">Tidak tampil? Buka Instagram @everydaymandarin →</a>
+        </div>
       </div>
     </section>
 
