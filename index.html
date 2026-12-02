@@ -170,10 +170,39 @@
     .card { background: #fff; border: 1px solid var(--line); border-radius: 24px; padding: 32px; }
     .card h3 { font-size: 1.3rem; font-weight: 800; margin-bottom: 22px; display: flex; align-items: center; gap: 10px; }
     .card h3 .cn { color: var(--red); }
-    .banners { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: start; }
-    .banners a { border-radius: 14px; overflow: hidden; border: 1px solid var(--line); transition: transform .2s, box-shadow .2s; background: #fff; }
-    .banners a:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
-    .banners img { width: 100%; }
+    .visa-banner { display: block; max-width: 320px; border-radius: 14px; overflow: hidden; border: 1px solid var(--line); transition: transform .2s, box-shadow .2s; }
+    .visa-banner:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .visa-banner img { width: 100%; }
+    .news-section { padding-top: 0; }
+
+    /* Jobs */
+    .jobs-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; margin-bottom: 36px; flex-wrap: wrap; }
+    .jobs-tools { display: flex; flex-direction: column; gap: 12px; align-items: flex-end; flex: 1 1 360px; max-width: 520px; }
+    .chips { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+    .chip { font: inherit; font-size: .85rem; font-weight: 700; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: #444a5c; cursor: pointer; transition: .2s; }
+    .chip:hover { border-color: var(--red); color: var(--red); }
+    .chip.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+    .job-search { width: 100%; font: inherit; font-size: .95rem; padding: 13px 18px; border-radius: 14px; border: 1px solid var(--line); background: var(--cream); outline: 0; transition: border-color .2s, background .2s; }
+    .job-search:focus { border-color: var(--red); background: #fff; }
+    .job-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .job-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; display: flex; flex-direction: column; gap: 12px; transition: transform .2s, box-shadow .2s, border-color .2s; min-height: 210px; }
+    .job-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); border-color: transparent; }
+    .job-top { display: flex; gap: 14px; align-items: flex-start; }
+    .job-logo { flex: 0 0 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; color: #fff; font-size: 1.05rem; }
+    .job-card h3 { font-size: 1.02rem; font-weight: 800; line-height: 1.35; }
+    .job-card .company { font-size: .88rem; color: var(--muted); font-weight: 600; margin-top: 2px; }
+    .job-tags { display: flex; flex-wrap: wrap; gap: 6px; }
+    .job-tags span { font-size: .76rem; font-weight: 600; padding: 5px 10px; border-radius: 8px; background: #f4f2ee; color: #4a4f60; }
+    .job-tags .salary { background: #eaf6ee; color: #1f7a3d; }
+    .job-bottom { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 10px; padding-top: 12px; border-top: 1px dashed var(--line); font-size: .8rem; color: var(--muted); }
+    .job-bottom a { font-weight: 700; color: var(--red); white-space: nowrap; }
+    .job-card.skeleton { background: linear-gradient(90deg, #f4f2ee 25%, #faf8f5 50%, #f4f2ee 75%); background-size: 200% 100%; animation: shimmer 1.4s infinite; border: 0; }
+    @keyframes shimmer { to { background-position: -200% 0; } }
+    .job-empty { grid-column: 1 / -1; text-align: center; padding: 40px; color: var(--muted); border: 1px dashed var(--line); border-radius: var(--radius); }
+    .jobs-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-top: 28px; flex-wrap: wrap; font-size: .85rem; color: var(--muted); }
+    .jobs-foot-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn-outline { border-color: var(--line); background: #fff; color: var(--ink); }
+    .btn-outline:hover { border-color: var(--ink); }
     .news-list li { padding: 16px 0; border-bottom: 1px solid var(--line); }
     .news-list li:last-child { border-bottom: 0; }
     .news-list time { font-size: .78rem; font-weight: 600; color: var(--gold); letter-spacing: .04em; }
@@ -233,7 +262,7 @@
 
     /* Responsive */
     @media (max-width: 1080px) {
-      .service-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-grid, .job-grid { grid-template-columns: repeat(2, 1fr); }
       .gallery { grid-template-columns: repeat(2, 1fr); }
       .hero .container { grid-template-columns: 1fr; gap: 40px; }
       .club .container { grid-template-columns: 1fr; gap: 18px; text-align: left; }
@@ -264,8 +293,11 @@
       .hero .container { padding: 64px 0 72px; }
       .hero-actions .btn { flex: 1 1 100%; }
       .hero-card { padding: 24px; }
-      .service-grid, .gallery, .benefits ul, .banners { grid-template-columns: 1fr; }
-      .banners { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .service-grid, .gallery, .benefits ul, .job-grid { grid-template-columns: 1fr; }
+      .jobs-tools { align-items: stretch; }
+      .chips { justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
+      .chip { white-space: nowrap; }
+      .jobs-foot-actions, .jobs-foot-actions .btn { width: 100%; }
       .benefits { padding: 26px; }
       .card { padding: 24px; }
       .contact-info { padding: 32px 24px; }
@@ -462,22 +494,42 @@
       </div>
     </section>
 
-    <!-- LOWONGAN + NEWS -->
-    <section class="section" id="lowongan">
+    <!-- LOWONGAN -->
+    <section class="section jobs-section" id="lowongan">
       <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">Info Terbaru</span>
-          <h2>Lowongan Kerja Mandarin &amp; News</h2>
-        </div>
-        <div class="info-grid">
-          <div class="card reveal">
-            <h3><span class="cn">招聘</span> Lowongan Kerja Mandarin &amp; Visa</h3>
-            <div class="banners">
-              <a href="https://wa.me/6281399933100" target="_blank" rel="noopener"><img src="assets/solidsteel2.jpg" alt="PT. Solid Super Steel - Vacancy Penerjemah Mandarin" loading="lazy" /></a>
-              <a href="https://wa.me/6281399933100" target="_blank" rel="noopener"><img src="assets/shineking3.jpg" alt="Shineking China Company - Vacancy Sales Staff & Accountant" loading="lazy" /></a>
-              <a href="https://wa.me/6281399933100" target="_blank" rel="noopener"><img src="assets/bisa.JPG" alt="Visa China Rp 570.000 - Visa Taiwan Rp 510.000" loading="lazy" /></a>
-            </div>
+        <div class="jobs-head reveal">
+          <div class="section-head" style="margin-bottom:0">
+            <span class="eyebrow">招聘 · Lowongan Terbaru</span>
+            <h2>Lowongan Kerja Mandarin</h2>
+            <p>Info lowongan kerja terbaru bagi Anda yang bisa Mandarin, dirangkum dari Google.</p>
           </div>
+          <div class="jobs-tools">
+            <div class="chips" role="tablist">
+              <button class="chip active" data-cat="all">Semua</button>
+              <button class="chip" data-cat="penerjemah">Penerjemah</button>
+              <button class="chip" data-cat="guru">Guru / Tutor</button>
+              <button class="chip" data-cat="bisnis">Bisnis &amp; Admin</button>
+            </div>
+            <input type="search" id="jobSearch" class="job-search" placeholder="Cari posisi, perusahaan, atau kota..." aria-label="Cari lowongan" />
+          </div>
+        </div>
+        <div class="job-grid" id="jobGrid" aria-live="polite">
+          <div class="job-card skeleton"></div><div class="job-card skeleton"></div><div class="job-card skeleton"></div>
+        </div>
+        <div class="jobs-foot">
+          <span id="jobMeta"></span>
+          <div class="jobs-foot-actions">
+            <button class="btn btn-outline" id="jobMore" hidden>Tampilkan lebih banyak</button>
+            <a class="btn btn-primary" href="https://www.google.com/search?q=lowongan+kerja+bahasa+mandarin&amp;ibp=htl;jobs" target="_blank" rel="noopener">Lihat semua di Google</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NEWS -->
+    <section class="section news-section">
+      <div class="container">
+        <div class="info-grid">
           <div class="card reveal">
             <h3><span class="cn">新闻</span> News</h3>
             <ul class="news-list">
@@ -488,6 +540,10 @@
               <li><time>2012-03-30 13:29:54</time><a href="https://www.everydaymandarin.com/news/read/24" target="_blank" rel="noopener">Aksi Unik Seniman China</a></li>
             </ul>
             <a href="https://www.everydaymandarin.com/news/archive" target="_blank" rel="noopener" class="link-more">More News →</a>
+          </div>
+          <div class="card reveal">
+            <h3><span class="cn">签证</span> Visa China &amp; Taiwan</h3>
+            <a class="visa-banner" href="https://wa.me/6281399933100" target="_blank" rel="noopener"><img src="assets/bisa.JPG" alt="Visa China Rp 570.000 - Visa Taiwan Rp 510.000" loading="lazy" /></a>
           </div>
         </div>
       </div>
@@ -581,7 +637,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>Everyday Mandarin 2019</span>
+        <span>&copy; 2026 Everyday Mandarin. All rights reserved.</span>
         <span><a href="http://www.lintasglobal.com" target="_blank" rel="noopener">Powered By SLG</a></span>
       </div>
     </div>
@@ -632,6 +688,73 @@
     }));
     lb.addEventListener('click', () => lb.classList.remove('open'));
     document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+    const jobGrid = document.getElementById('jobGrid');
+    const jobMeta = document.getElementById('jobMeta');
+    const jobMore = document.getElementById('jobMore');
+    const jobSearch = document.getElementById('jobSearch');
+    const PAGE = 9;
+    const catColor = { penerjemah: 'var(--red)', guru: 'var(--blue)', bisnis: 'var(--gold)' };
+    let allJobs = [], cat = 'all', shown = PAGE;
+
+    const esc = (v) => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const safeUrl = (u) => /^https?:\/\//i.test(u || '') ? u : '#';
+    const ago = (job) => {
+      if (job.postedAgo) return job.postedAgo;
+      if (!job.posted) return '';
+      const d = Math.round((Date.now() - new Date(job.posted)) / 864e5);
+      return d <= 0 ? 'Hari ini' : d < 30 ? `${d} hari lalu` : `${Math.round(d / 30)} bulan lalu`;
+    };
+
+    function renderJobs() {
+      const q = jobSearch.value.trim().toLowerCase();
+      const list = allJobs.filter(j => (cat === 'all' || j.category === cat) &&
+        (!q || [j.title, j.company, j.location].join(' ').toLowerCase().includes(q)));
+      if (!list.length) {
+        jobGrid.innerHTML = '<div class="job-empty">Belum ada lowongan yang cocok. Coba kata kunci lain atau <a href="https://wa.me/6281399933100" target="_blank" rel="noopener" style="color:var(--red);font-weight:700">tanya kami via WhatsApp</a>.</div>';
+        jobMore.hidden = true;
+        return;
+      }
+      jobGrid.innerHTML = list.slice(0, shown).map(j => `
+        <article class="job-card">
+          <div class="job-top">
+            <span class="job-logo" style="background:${catColor[j.category] || 'var(--ink)'}">${esc((j.company || '?').replace(/^(PT\.?|CV\.?)\s*/i, '').charAt(0).toUpperCase())}</span>
+            <div><h3>${esc(j.title)}</h3><div class="company">${esc(j.company)}</div></div>
+          </div>
+          <div class="job-tags">
+            ${j.location ? `<span>📍 ${esc(j.location)}</span>` : ''}
+            ${j.type ? `<span>${esc(j.type)}</span>` : ''}
+            <span class="salary">${esc(j.salary || 'Gaji tidak ditampilkan')}</span>
+          </div>
+          <div class="job-bottom">
+            <span>${esc([j.source, ago(j)].filter(Boolean).join(' · '))}</span>
+            <a href="${esc(safeUrl(j.link))}" target="_blank" rel="noopener nofollow">Lamar →</a>
+          </div>
+        </article>`).join('');
+      jobMore.hidden = list.length <= shown;
+    }
+
+    async function loadJobs() {
+      let data;
+      try {
+        const res = await fetch('/api/jobs');
+        if (!res.ok) throw new Error(res.status);
+        data = await res.json();
+      } catch {
+        try { data = await (await fetch('data/jobs.json')).json(); } catch { data = { jobs: [] }; }
+      }
+      allJobs = data.jobs || [];
+      const when = data.updated ? new Date(data.updated).toLocaleDateString('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
+      jobMeta.textContent = `${allJobs.length} lowongan${when ? ' · diperbarui ' + when : ''}${data.source === 'google' ? ' · sumber: Google Jobs' : ''}`;
+      renderJobs();
+    }
+
+    document.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
+      document.querySelectorAll('.chip').forEach(x => x.classList.toggle('active', x === c));
+      cat = c.dataset.cat; shown = PAGE; renderJobs();
+    }));
+    jobSearch.addEventListener('input', () => { shown = PAGE; renderJobs(); });
+    jobMore.addEventListener('click', () => { shown += PAGE; renderJobs(); });
+    loadJobs();
   </script>
 </body>
 </html>
